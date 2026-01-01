@@ -1,0 +1,50 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card_white"
+    android:elevation="6dp"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp">
+
+    <TextView
+        android:id="@+id/txtEventName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Event Name"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"/>
+
+    <TextView
+        android:id="@+id/txtEventDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📅 Date"
+        android:layout_marginTop="6dp"
+        android:textColor="@android:color/black"/>
+
+    <TextView
+        android:id="@+id/txtEventSport"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏀 Sport Type"
+        android:layout_marginTop="4dp"
+        android:textColor="@android:color/black"/>
+
+    <TextView
+        android:id="@+id/txtEventLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📍 Location"
+        android:layout_marginTop="4dp"
+        android:textColor="@android:color/black"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Register"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

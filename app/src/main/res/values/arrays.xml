@@ -1,0 +1,22 @@
+<resources>
+
+    <string-array name="sport_types">
+        <item>Football</item>
+        <item>Basketball</item>
+        <item>Tennis</item>
+    </string-array>
+
+    <string-array name="court_numbers">
+        <item>Court 1</item>
+        <item>Court 2</item>
+        <item>Court 3</item>
+    </string-array>
+
+    <string-array name="time_slots">
+        <item>4:00 PM - 5:00 PM</item>
+        <item>5:00 PM - 6:00 PM</item>
+        <item>6:00 PM - 7:00 PM</item>
+        <item>7:00 PM - 8:00 PM</item>
+    </string-array>
+
+</resources>
